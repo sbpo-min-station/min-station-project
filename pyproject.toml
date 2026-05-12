@@ -1,8 +1,8 @@
 [tool.poetry]
-name = "projeto-mestrado"
+name = "min-station"
 version = "0.1.0"
 description = ""
-authors = ["Eliel <e295745@dac.unicamp.br>"]
+authors = []
 readme = "README.md"
 
 [tool.poetry.dependencies]
